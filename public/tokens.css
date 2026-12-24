@@ -1,0 +1,52 @@
+/* Design tokens for the jlr design system. Change values here, not in styles.css. */
+:root {
+  color-scheme: light dark;
+  --page: #ffffff;
+  --surface: #f1f5fb;
+  --surface-raised: #ffffff;
+  --navy: #111c3d;
+  --band: #111c3d;
+  --on-band: #ffffff;
+  --ink: #111c3d;
+  --ink-muted: #505873;
+  --accent: #86c5f4;
+  --accent-hover: #a8d6f8;
+  --on-accent: #111c3d;
+  --accent-tint: #e1f0fc;
+  --accent-deep: #1f5c99;
+  --line: #d5ddea;
+  --line-strong: #6f7b9b;
+  --focus: #1f5c99;
+  --danger: #a8321f;
+  --success: #0b6a5e;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 80px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-full: 9999px;
+  --font-serif: Newsreader, Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0b132b;
+    --surface: #14204a;
+    --surface-raised: #1a2857;
+    --band: #1a2857;
+    --ink: #f1f5fb;
+    --ink-muted: #b4bfd9;
+    --accent-tint: #1d3763;
+    --accent-deep: #86c5f4;
+    --line: #2c3c6e;
+    --line-strong: #8492bc;
+    --focus: #a8d6f8;
+    --danger: #ffb3a3;
+    --success: #85dbc9;
+  }
+}

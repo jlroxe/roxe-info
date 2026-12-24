@@ -7,6 +7,11 @@ Personal website for Jay Roxe. Also the template for later sites.
 - Hosted on Cloudflare Workers static assets. Config is `wrangler.jsonc`.
 - Pushing to `main` deploys. Do new work on a branch and check it before merging.
 
+## Design
+- Follow the jlr design system: https://claude.ai/artifact/BVD7wbS84p9DErEc8P9ERr
+- Colors, fonts and spacing are variables in `public/tokens.css`. Use them in `styles.css` instead of raw values.
+- Fonts are served from `public/fonts/`, both under the SIL Open Font License.
+
 ## Rules
 - This is a public site. No family details, home address or phone number.
 - No employer confidential information, code or data.
