@@ -20,5 +20,6 @@ Personal website for Jay Roxe. Also the template for later sites.
 - Secrets never go in the repo. Use Cloudflare secrets.
 - Ask before changing DNS or adding a paid service.
 
-## Later: contact form
-Worker endpoint, D1 for storage, Turnstile checked on the server, email alert to a verified address.
+## Contact form
+See `README.md`. Settings differ between the live site and branch previews in `wrangler.jsonc`.
+Security headers are in `public/_headers`. A new outside script or frame must be allowed there.
